@@ -1,0 +1,13 @@
+genre,comparison,n_X,n_Y,jsd_cond_bits,random_p2_5,random_p97_5,observed_percentile
+comedy,Shakespeare vs other Chamberlain/King works,9,16,0.4661,0.1697,0.3639,100.0
+comedy,Shakespeare vs works of other named companies,9,102,0.2646,0.138,0.3274,85.0
+comedy,other Chamberlain/King works vs works of other named companies,16,102,0.2086,0.095,0.2193,95.3
+comedy,Shakespeare vs genre without any Chamberlain/King work,9,126,0.2578,0.1441,0.3348,72.6
+comedy,other Chamberlain/King works vs genre without any Chamberlain/King work,16,126,0.2108,0.0967,0.2245,94.7
+comedy,Shakespeare vs all other works of the genre (thesis 3.2),9,142,0.2665,0.1415,0.3394,80.3
+tragedy,Shakespeare vs other Chamberlain/King works,10,17,0.3614,0.1679,0.4584,86.4
+tragedy,Shakespeare vs works of other named companies,10,39,0.3514,0.1531,0.3865,92.0
+tragedy,other Chamberlain/King works vs works of other named companies,17,39,0.1806,0.094,0.2691,65.5
+tragedy,Shakespeare vs genre without any Chamberlain/King work,10,84,0.3387,0.1705,0.3909,86.1
+tragedy,other Chamberlain/King works vs genre without any Chamberlain/King work,17,84,0.2672,0.1097,0.283,95.5
+tragedy,Shakespeare vs all other works of the genre (thesis 3.2),10,101,0.3208,0.159,0.3829,85.1

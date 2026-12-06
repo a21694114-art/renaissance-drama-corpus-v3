@@ -31,7 +31,7 @@ texts_analysis_en/  ·  texts_analysis_en_reg/  ·  supplementary/  ·  manifest
    ▼ 10. review — keywords, AI drafts, workbook; every cluster read and classified by hand
    ▼ 11. genre comparison — chunk → edition → work → genre; dominant-work check
    ▼
-docs/  —  evidence site: map · topics · genre · plays · chunks · methods
+docs/  —  evidence site: map · topics · genre · authors · chronology · companies · plays · chunks · methods
 ```
 
 Steps 1–5 are documented below; steps 6–11 in `ab_spelling/README.md`, and the parameters actually
@@ -185,6 +185,16 @@ The chunk-level topic model built on this corpus, its review workbook and the ag
 genre live in `ab_spelling/` (see its README). The static evidence site generated from it —
 interactive map, one page per topic, play and chunk, genre comparison, methods — is in `docs/`
 and published at https://a21694114-art.github.io/renaissance-drama-corpus-v3/.
+
+The acting-company comparison (company groups within comedy, tragedy and history against the rest
+of the genre; whole repertories with plain and genre-matched random references; the plays behind
+two concentrations of subject matter) is computed by `ab_spelling/code/26_company_by_genre.py` and
+`27_company_overall.py` from the frozen `work_topic_share.csv`, `topic_sheet.csv` and
+`company_fields_by_work.csv` of the published run. Its result files, the tables and figures derived
+from them, and the README recording the corrections made after the external audit of the first run
+(2026-11-23) are under `ab_spelling/results_masked_hdb10/topics_B_s42/aggregate/company_comparison/`;
+`28_company_page.py` writes the site's Companies page (`docs/companies.html`) and the downloads under
+`docs/data/company_comparison/` from them (`bash ab_spelling/run_b.sh companies`).
 
 ## Reproducing
 

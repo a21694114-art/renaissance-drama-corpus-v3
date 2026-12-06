@@ -1,0 +1,17 @@
+genre,genre_plays,company,n,n_queried,n_display,full_period,date_restricted,date_span,largest_difference,largest_topic,largest_diff_pp,largest_works_A_with
+comedy,151,Queen Henrietta Maria's Men,20,1,20 (1),0.216 (above range),0.218 (within range),1626–1638,T0 Court life +13.0,0,12.98,6
+comedy,151,Children of the Queen's Revels,15,1,15 (1),0.136 (within range),0.153 (within range),1604–1610,"T8 Captains, gallants and cheats +2.6",8,2.63,6
+comedy,151,King's Men,14,0,14 (0),0.198 (within range),0.184 (within range),1604–1636,"T3 Sickness, physic and doctors +3.1",3,3.06,6
+comedy,151,Children of Paul's (second),13,2,13 (2),0.168 (within range),0.187 (within range),1599–1606,"T8 Captains, gallants and cheats +3.4",8,3.42,4
+comedy,151,Lord Chamberlain's (Hunsdon's) Men,11,1,11 (1),0.209 (within range),0.285 (within range),1594–1603,T4 Love-longing +2.7,4,2.73,5
+comedy,151,Admiral's (Nottingham's) Men,6,0,6 (0),0.417 (within range),0.463 (within range),1596–1600,"T3 Sickness, physic and doctors −2.6",3,-2.56,0
+comedy,151,Children of the King's Revels,6,0,6 (0),0.203 (within range),—,,"T3 Sickness, physic and doctors +6.3",3,6.27,2
+comedy,151,Lady Elizabeth's Men,5,1,5 (1),0.340 (within range),0.361 (within range),1613–1625,T0 Court life −4.9,0,-4.86,0
+comedy,151,Children of Paul's (first),5,1,5 (1),0.539 (above range),—,,"T21 Cupid, Venus and the nymphs +8.4",21,8.41,2
+tragedy,111,King's Men,23,1,23 (1),0.252 (above range),0.139 (within range),1603–1635,T0 Court life +5.6,0,5.62,9
+tragedy,111,Admiral's (Nottingham's) Men,9,2,9 (2),0.322 (within range),0.286 (within range),1587–1622,T17 Eastern conquest +11.3,17,11.3,3
+tragedy,111,Children of the Queen's Revels,5,0,5 (0),0.295 (within range),0.335 (within range),1605–1610,T2 Roman politics −5.3,2,-5.32,2
+tragedy,111,Queen Henrietta Maria's Men,5,0,5 (0),0.454 (within range),0.425 (within range),1626–1635,T0 Court life +26.1,0,26.07,3
+history,34,Lord Chamberlain's (Hunsdon's) Men,7,0,7 (0),0.230 (within range),—,,"T18 Rebels, barons and the king's wars −5.2",18,-5.21,3
+history,34,Queen Elizabeth's Men,6,3,6 (3),0.374 (within range),—,,"T5 Christian faith, sin and salvation +11.6",5,11.6,1
+history,34,Derby's (Strange's) Men,5,2,5 (2),0.286 (within range),—,,T10 England and France +16.4,10,16.37,4

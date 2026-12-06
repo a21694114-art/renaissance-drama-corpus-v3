@@ -1,0 +1,348 @@
+genre,company,variant,dropped,jsd_cond,delta
+comedy,Queen Henrietta Maria's Men,base,A Maidenhead Well Lost,0.2135,-0.0028
+comedy,Queen Henrietta Maria's Men,base,A New Trick to Cheat the Devil,0.2441,0.0279
+comedy,Queen Henrietta Maria's Men,base,A New Way to Pay Old Debts,0.2195,0.0032
+comedy,Queen Henrietta Maria's Men,base,A Tale of a Tub,0.2031,-0.0131
+comedy,Queen Henrietta Maria's Men,base,Covent Garden,0.2259,0.0097
+comedy,Queen Henrietta Maria's Men,base,Hyde Park,0.2258,0.0095
+comedy,Queen Henrietta Maria's Men,base,The Antipodes,0.238,0.0218
+comedy,Queen Henrietta Maria's Men,base,The Ball,0.225,0.0088
+comedy,Queen Henrietta Maria's Men,base,The Bird in a Cage (The Beauties),0.208,-0.0082
+comedy,Queen Henrietta Maria's Men,base,The Example,0.2234,0.0072
+comedy,Queen Henrietta Maria's Men,base,The Fancies Chaste and Noble,0.2205,0.0042
+comedy,Queen Henrietta Maria's Men,base,The Gamester,0.2228,0.0065
+comedy,Queen Henrietta Maria's Men,base,The Grateful Servant (The Faithful Servant),0.2062,-0.01
+comedy,Queen Henrietta Maria's Men,base,The Great Duke of Florence,0.2026,-0.0136
+comedy,Queen Henrietta Maria's Men,base,The Hollander (Love's Trial),0.2431,0.0269
+comedy,Queen Henrietta Maria's Men,base,The Humorous Courtier (The Duke),0.2024,-0.0138
+comedy,Queen Henrietta Maria's Men,base,The Lady of Pleasure,0.2211,0.0049
+comedy,Queen Henrietta Maria's Men,base,The Opportunity,0.1951,-0.0211
+comedy,Queen Henrietta Maria's Men,base,The Wedding,0.2311,0.0149
+comedy,Queen Henrietta Maria's Men,base,The Witty Fair One,0.2305,0.0143
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,A Maidenhead Well Lost,0.2114,-0.0069
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,A New Trick to Cheat the Devil,0.2146,-0.0037
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,A New Way to Pay Old Debts,0.2224,0.0041
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,A Tale of a Tub,0.2228,0.0045
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,Covent Garden,0.2316,0.0134
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,Hyde Park,0.218,-0.0003
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Antipodes,0.2439,0.0257
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Ball,0.2221,0.0038
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Bird in a Cage (The Beauties),0.2108,-0.0074
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Example,0.2249,0.0066
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Fancies Chaste and Noble,0.2256,0.0073
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Gamester,0.2274,0.0091
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Grateful Servant (The Faithful Servant),0.2068,-0.0114
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Great Duke of Florence,0.205,-0.0132
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Hollander (Love's Trial),0.2503,0.0321
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Humorous Courtier (The Duke),0.2067,-0.0116
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Lady of Pleasure,0.222,0.0037
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Opportunity,0.1987,-0.0196
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Wedding,0.2314,0.0132
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,The Witty Fair One,0.236,0.0177
+comedy,Queen Henrietta Maria's Men,"without Shirley, James (n=11 removed)",A Maidenhead Well Lost,0.2662,-0.0006
+comedy,Queen Henrietta Maria's Men,"without Shirley, James (n=11 removed)",A New Trick to Cheat the Devil,0.317,0.0502
+comedy,Queen Henrietta Maria's Men,"without Shirley, James (n=11 removed)",A New Way to Pay Old Debts,0.2815,0.0147
+comedy,Queen Henrietta Maria's Men,"without Shirley, James (n=11 removed)",A Tale of a Tub,0.2212,-0.0456
+comedy,Queen Henrietta Maria's Men,"without Shirley, James (n=11 removed)",Covent Garden,0.2831,0.0163
+comedy,Queen Henrietta Maria's Men,"without Shirley, James (n=11 removed)",The Antipodes,0.3084,0.0416
+comedy,Queen Henrietta Maria's Men,"without Shirley, James (n=11 removed)",The Fancies Chaste and Noble,0.2817,0.0149
+comedy,Queen Henrietta Maria's Men,"without Shirley, James (n=11 removed)",The Great Duke of Florence,0.2782,0.0114
+comedy,Queen Henrietta Maria's Men,"without Shirley, James (n=11 removed)",The Hollander (Love's Trial),0.3224,0.0556
+comedy,Children of the Queen's Revels,base,A Woman Is a Weathercock,0.1361,-0.0003
+comedy,Children of the Queen's Revels,base,All Fools,0.1329,-0.0035
+comedy,Children of the Queen's Revels,base,Amends for Ladies,0.1424,0.006
+comedy,Children of the Queen's Revels,base,Eastward Ho,0.1315,-0.0049
+comedy,Children of the Queen's Revels,base,"Epicene, or The Silent Woman",0.1403,0.0039
+comedy,Children of the Queen's Revels,base,Law Tricks,0.1343,-0.0021
+comedy,Children of the Queen's Revels,base,May Day,0.128,-0.0084
+comedy,Children of the Queen's Revels,base,"Parasitaster, or The Fawn",0.1497,0.0133
+comedy,Children of the Queen's Revels,base,The Dutch Courtesan (Cockle de Moye),0.1654,0.029
+comedy,Children of the Queen's Revels,base,The Fleer,0.1397,0.0033
+comedy,Children of the Queen's Revels,base,The Isle of Gulls,0.1576,0.0212
+comedy,Children of the Queen's Revels,base,The Knight of the Burning Pestle,0.1376,0.0012
+comedy,Children of the Queen's Revels,base,The Scornful Lady,0.1395,0.0031
+comedy,Children of the Queen's Revels,base,The Widow's Tears,0.1411,0.0047
+comedy,Children of the Queen's Revels,base,Your Five Gallants (The Five Witty Gallants),0.1548,0.0184
+comedy,Children of the Queen's Revels,period-matched 1604-1610,A Woman Is a Weathercock,0.1431,-0.0104
+comedy,Children of the Queen's Revels,period-matched 1604-1610,All Fools,0.1525,-0.001
+comedy,Children of the Queen's Revels,period-matched 1604-1610,Amends for Ladies,0.1719,0.0185
+comedy,Children of the Queen's Revels,period-matched 1604-1610,Eastward Ho,0.1522,-0.0012
+comedy,Children of the Queen's Revels,period-matched 1604-1610,"Epicene, or The Silent Woman",0.1591,0.0057
+comedy,Children of the Queen's Revels,period-matched 1604-1610,Law Tricks,0.1451,-0.0084
+comedy,Children of the Queen's Revels,period-matched 1604-1610,May Day,0.1607,0.0073
+comedy,Children of the Queen's Revels,period-matched 1604-1610,"Parasitaster, or The Fawn",0.1523,-0.0012
+comedy,Children of the Queen's Revels,period-matched 1604-1610,The Dutch Courtesan (Cockle de Moye),0.1742,0.0208
+comedy,Children of the Queen's Revels,period-matched 1604-1610,The Fleer,0.1579,0.0044
+comedy,Children of the Queen's Revels,period-matched 1604-1610,The Isle of Gulls,0.1576,0.0041
+comedy,Children of the Queen's Revels,period-matched 1604-1610,The Knight of the Burning Pestle,0.1542,0.0007
+comedy,Children of the Queen's Revels,period-matched 1604-1610,The Scornful Lady,0.1591,0.0056
+comedy,Children of the Queen's Revels,period-matched 1604-1610,The Widow's Tears,0.1527,-0.0008
+comedy,Children of the Queen's Revels,period-matched 1604-1610,Your Five Gallants (The Five Witty Gallants),0.1878,0.0343
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)",A Woman Is a Weathercock,0.1154,-0.0033
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)",Amends for Ladies,0.1232,0.0045
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)","Epicene, or The Silent Woman",0.1245,0.0059
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)",Law Tricks,0.1131,-0.0055
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)","Parasitaster, or The Fawn",0.1325,0.0139
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)",The Dutch Courtesan (Cockle de Moye),0.1557,0.0371
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)",The Fleer,0.1204,0.0018
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)",The Isle of Gulls,0.1387,0.0201
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)",The Knight of the Burning Pestle,0.1213,0.0027
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)",The Scornful Lady,0.133,0.0144
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)",Your Five Gallants (The Five Witty Gallants),0.1421,0.0234
+comedy,King's Men,base,A Game at Chess,0.2082,0.0098
+comedy,King's Men,base,Rule a Wife and Have a Wife,0.2138,0.0154
+comedy,King's Men,base,The Alchemist,0.2022,0.0038
+comedy,King's Men,base,The City Match,0.2014,0.003
+comedy,King's Men,base,The Devil Is an Ass,0.2068,0.0084
+comedy,King's Men,base,The Elder Brother,0.2058,0.0074
+comedy,King's Men,base,The Late Lancashire Witches,0.1941,-0.0043
+comedy,King's Men,base,The London Prodigal,0.1874,-0.0111
+comedy,King's Men,base,"The Magnetic Lady, or Humors Reconciled",0.1923,-0.0061
+comedy,King's Men,base,"The New Inn, or The Light Heart",0.21,0.0116
+comedy,King's Men,base,The Northern Lass,0.2034,0.005
+comedy,King's Men,base,The Staple of News,0.2083,0.0099
+comedy,King's Men,base,The Tempest,0.2243,0.0259
+comedy,King's Men,base,"Volpone, or The Fox",0.212,0.0136
+comedy,King's Men,period-matched 1604-1636,A Game at Chess,0.1945,0.0101
+comedy,King's Men,period-matched 1604-1636,Rule a Wife and Have a Wife,0.2064,0.022
+comedy,King's Men,period-matched 1604-1636,The Alchemist,0.1928,0.0084
+comedy,King's Men,period-matched 1604-1636,The City Match,0.1916,0.0072
+comedy,King's Men,period-matched 1604-1636,The Devil Is an Ass,0.194,0.0096
+comedy,King's Men,period-matched 1604-1636,The Elder Brother,0.1886,0.0041
+comedy,King's Men,period-matched 1604-1636,The Late Lancashire Witches,0.1797,-0.0048
+comedy,King's Men,period-matched 1604-1636,The London Prodigal,0.1742,-0.0103
+comedy,King's Men,period-matched 1604-1636,"The Magnetic Lady, or Humors Reconciled",0.1767,-0.0078
+comedy,King's Men,period-matched 1604-1636,"The New Inn, or The Light Heart",0.191,0.0066
+comedy,King's Men,period-matched 1604-1636,The Northern Lass,0.1914,0.0069
+comedy,King's Men,period-matched 1604-1636,The Staple of News,0.1942,0.0098
+comedy,King's Men,period-matched 1604-1636,The Tempest,0.1997,0.0153
+comedy,King's Men,period-matched 1604-1636,"Volpone, or The Fox",0.1965,0.0121
+comedy,King's Men,"without Jonson, Ben (n=6 removed)",A Game at Chess,0.3345,0.0269
+comedy,King's Men,"without Jonson, Ben (n=6 removed)",Rule a Wife and Have a Wife,0.3335,0.0259
+comedy,King's Men,"without Jonson, Ben (n=6 removed)",The City Match,0.345,0.0374
+comedy,King's Men,"without Jonson, Ben (n=6 removed)",The Elder Brother,0.3309,0.0233
+comedy,King's Men,"without Jonson, Ben (n=6 removed)",The Late Lancashire Witches,0.3176,0.01
+comedy,King's Men,"without Jonson, Ben (n=6 removed)",The London Prodigal,0.2876,-0.02
+comedy,King's Men,"without Jonson, Ben (n=6 removed)",The Northern Lass,0.3584,0.0508
+comedy,King's Men,"without Jonson, Ben (n=6 removed)",The Tempest,0.3444,0.0368
+comedy,Children of Paul's (second),base,"A Mad World, My Masters",0.2176,0.0496
+comedy,Children of Paul's (second),base,A Trick to Catch the Old One,0.1589,-0.0091
+comedy,Children of Paul's (second),base,Antonio and Mellida,0.1783,0.0103
+comedy,Children of Paul's (second),base,Jack Drum's Entertainment (Katherine and Pasquil),0.1826,0.0146
+comedy,Children of Paul's (second),base,Michaelmas Term,0.1819,0.0138
+comedy,Children of Paul's (second),base,Northward Ho,0.1752,0.0072
+comedy,Children of Paul's (second),base,The Maid's Metamorphosis,0.1777,0.0096
+comedy,Children of Paul's (second),base,The Phoenix,0.169,0.001
+comedy,Children of Paul's (second),base,"The Puritan, or The Widow of Watling Street (The Puritan Widow)",0.1549,-0.0131
+comedy,Children of Paul's (second),base,The Woman Hater (The Hungry Courtier),0.1915,0.0235
+comedy,Children of Paul's (second),base,Westward Ho,0.1688,0.0008
+comedy,Children of Paul's (second),base,What You Will,0.1754,0.0074
+comedy,Children of Paul's (second),base,Wily Beguiled,0.1881,0.0201
+comedy,Children of Paul's (second),period-matched 1599-1606,"A Mad World, My Masters",0.2298,0.0427
+comedy,Children of Paul's (second),period-matched 1599-1606,A Trick to Catch the Old One,0.1621,-0.0251
+comedy,Children of Paul's (second),period-matched 1599-1606,Antonio and Mellida,0.2029,0.0157
+comedy,Children of Paul's (second),period-matched 1599-1606,Jack Drum's Entertainment (Katherine and Pasquil),0.2033,0.0161
+comedy,Children of Paul's (second),period-matched 1599-1606,Michaelmas Term,0.1984,0.0112
+comedy,Children of Paul's (second),period-matched 1599-1606,Northward Ho,0.2,0.0129
+comedy,Children of Paul's (second),period-matched 1599-1606,The Maid's Metamorphosis,0.1823,-0.0049
+comedy,Children of Paul's (second),period-matched 1599-1606,The Phoenix,0.194,0.0069
+comedy,Children of Paul's (second),period-matched 1599-1606,"The Puritan, or The Widow of Watling Street (The Puritan Widow)",0.1796,-0.0076
+comedy,Children of Paul's (second),period-matched 1599-1606,The Woman Hater (The Hungry Courtier),0.2116,0.0245
+comedy,Children of Paul's (second),period-matched 1599-1606,Westward Ho,0.1817,-0.0054
+comedy,Children of Paul's (second),period-matched 1599-1606,What You Will,0.2051,0.0179
+comedy,Children of Paul's (second),period-matched 1599-1606,Wily Beguiled,0.2035,0.0163
+comedy,Children of Paul's (second),"without Middleton, Thomas (n=5 removed)",Antonio and Mellida,0.2662,0.0081
+comedy,Children of Paul's (second),"without Middleton, Thomas (n=5 removed)",Jack Drum's Entertainment (Katherine and Pasquil),0.2749,0.0168
+comedy,Children of Paul's (second),"without Middleton, Thomas (n=5 removed)",Northward Ho,0.3033,0.0452
+comedy,Children of Paul's (second),"without Middleton, Thomas (n=5 removed)",The Maid's Metamorphosis,0.2483,-0.0098
+comedy,Children of Paul's (second),"without Middleton, Thomas (n=5 removed)",The Woman Hater (The Hungry Courtier),0.2822,0.0241
+comedy,Children of Paul's (second),"without Middleton, Thomas (n=5 removed)",Westward Ho,0.2925,0.0343
+comedy,Children of Paul's (second),"without Middleton, Thomas (n=5 removed)",What You Will,0.2701,0.012
+comedy,Children of Paul's (second),"without Middleton, Thomas (n=5 removed)",Wily Beguiled,0.2851,0.027
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,A Midsummer Night's Dream,0.2042,-0.005
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,As You Like It,0.2173,0.0081
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,Every Man Out of His Humor,0.2293,0.0202
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,Every Man in His Humor,0.2449,0.0357
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,Love's Labor's Lost,0.2061,-0.0031
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,Much Ado About Nothing,0.2206,0.0114
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,The Merchant of Venice (The Jew of Venice),0.2354,0.0262
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,The Merry Devil of Edmonton,0.206,-0.0032
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,The Merry Wives of Windsor,0.2224,0.0132
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,The Two Gentlemen of Verona,0.2042,-0.005
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,"Twelfth Night, or What You Will",0.2129,0.0037
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,A Midsummer Night's Dream,0.2968,0.0116
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,As You Like It,0.3065,0.0213
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,Every Man Out of His Humor,0.3055,0.0203
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,Every Man in His Humor,0.3001,0.015
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,Love's Labor's Lost,0.3008,0.0156
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,Much Ado About Nothing,0.2848,-0.0004
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,The Merchant of Venice (The Jew of Venice),0.2912,0.006
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,The Merry Devil of Edmonton,0.2702,-0.015
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,The Merry Wives of Windsor,0.2946,0.0094
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,The Two Gentlemen of Verona,0.282,-0.0032
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,"Twelfth Night, or What You Will",0.2861,0.0009
+comedy,Lord Chamberlain's (Hunsdon's) Men,"without Shakespeare, William (n=8 removed)",Every Man Out of His Humor,0.5725,0.1396
+comedy,Lord Chamberlain's (Hunsdon's) Men,"without Shakespeare, William (n=8 removed)",Every Man in His Humor,0.5681,0.1352
+comedy,Lord Chamberlain's (Hunsdon's) Men,"without Shakespeare, William (n=8 removed)",The Merry Devil of Edmonton,0.4547,0.0218
+comedy,Admiral's (Nottingham's) Men,base,1 The Two Angry Women of Abingdon,0.4904,0.0738
+comedy,Admiral's (Nottingham's) Men,base,"Englishmen for My Money, or A Woman Will Have Her Will",0.413,-0.0036
+comedy,Admiral's (Nottingham's) Men,base,Look About You,0.4176,0.001
+comedy,Admiral's (Nottingham's) Men,base,Patient Grissel,0.4155,-0.0011
+comedy,Admiral's (Nottingham's) Men,base,The Blind Beggar of Alexandria (Irus),0.5236,0.1071
+comedy,Admiral's (Nottingham's) Men,base,"The Shoemaker's Holiday, or The Gentle Craft",0.4408,0.0242
+comedy,Admiral's (Nottingham's) Men,period-matched 1596-1600,1 The Two Angry Women of Abingdon,0.4995,0.0367
+comedy,Admiral's (Nottingham's) Men,period-matched 1596-1600,"Englishmen for My Money, or A Woman Will Have Her Will",0.4556,-0.0072
+comedy,Admiral's (Nottingham's) Men,period-matched 1596-1600,Look About You,0.4648,0.002
+comedy,Admiral's (Nottingham's) Men,period-matched 1596-1600,Patient Grissel,0.4698,0.007
+comedy,Admiral's (Nottingham's) Men,period-matched 1596-1600,The Blind Beggar of Alexandria (Irus),0.5696,0.1068
+comedy,Admiral's (Nottingham's) Men,period-matched 1596-1600,"The Shoemaker's Holiday, or The Gentle Craft",0.5022,0.0394
+comedy,Children of the King's Revels,base,Cupid's Whirligig,0.2197,0.0166
+comedy,Children of the King's Revels,base,Every Woman in Her Humor,0.2505,0.0474
+comedy,Children of the King's Revels,base,Humor Out of Breath,0.2807,0.0776
+comedy,Children of the King's Revels,base,"Ram Alley, or Merry Tricks",0.2321,0.0289
+comedy,Children of the King's Revels,base,The Family of Love,0.209,0.0059
+comedy,Children of the King's Revels,base,The Two Maids of More-Clacke,0.2197,0.0165
+comedy,Lady Elizabeth's Men,base,A Chaste Maid in Cheapside,0.365,0.0252
+comedy,Lady Elizabeth's Men,base,Bartholomew Fair,0.396,0.0561
+comedy,Lady Elizabeth's Men,base,Monsieur Thomas (Father's Own Son),0.4274,0.0875
+comedy,Lady Elizabeth's Men,base,"The Night Walker, or The Little Thief",0.3754,0.0355
+comedy,Lady Elizabeth's Men,base,The School of Compliment (Love Tricks),0.3655,0.0256
+comedy,Lady Elizabeth's Men,period-matched 1613-1625,A Chaste Maid in Cheapside,0.4006,0.0394
+comedy,Lady Elizabeth's Men,period-matched 1613-1625,Bartholomew Fair,0.4004,0.0391
+comedy,Lady Elizabeth's Men,period-matched 1613-1625,Monsieur Thomas (Father's Own Son),0.4666,0.1054
+comedy,Lady Elizabeth's Men,period-matched 1613-1625,"The Night Walker, or The Little Thief",0.4044,0.0431
+comedy,Lady Elizabeth's Men,period-matched 1613-1625,The School of Compliment (Love Tricks),0.345,-0.0162
+comedy,Children of Paul's (first),base,"Endymion, the Man in the Moon",0.5418,0.0027
+comedy,Children of Paul's (first),base,Gallathea,0.5061,-0.033
+comedy,Children of Paul's (first),base,Midas,0.603,0.0639
+comedy,Children of Paul's (first),base,Mother Bombie,0.6688,0.1297
+comedy,Children of Paul's (first),base,The Woman in the Moon,0.5308,-0.0082
+tragedy,King's Men,base,A Yorkshire Tragedy,0.2479,-0.0043
+tragedy,King's Men,base,Antony and Cleopatra,0.2588,0.0066
+tragedy,King's Men,base,Catiline His Conspiracy,0.2583,0.0061
+tragedy,King's Men,base,Coriolanus,0.2515,-0.0007
+tragedy,King's Men,base,King Lear,0.2502,-0.002
+tragedy,King's Men,base,Macbeth,0.2593,0.0071
+tragedy,King's Men,base,"Othello, the Moor of Venice",0.2553,0.0031
+tragedy,King's Men,base,Sejanus His Fall,0.2563,0.0041
+tragedy,King's Men,base,"The Atheist's Tragedy, or The Honest Man's Revenge",0.2571,0.005
+tragedy,King's Men,base,"The Bloody Brother (Rollo, Duke of Normandy)",0.2537,0.0015
+tragedy,King's Men,base,The Broken Heart,0.2631,0.0109
+tragedy,King's Men,base,The Conspiracy (Pallantus and Eudora),0.2611,0.0089
+tragedy,King's Men,base,The Cruel Brother,0.2498,-0.0024
+tragedy,King's Men,base,"The Devil's Charter, or Pope Alexander the Sixth",0.2561,0.0039
+tragedy,King's Men,base,The Duchess of Malfi,0.2486,-0.0036
+tragedy,King's Men,base,The Duke of Milan,0.2591,0.0069
+tragedy,King's Men,base,The Fatal Dowry,0.2551,0.0029
+tragedy,King's Men,base,The Maid's Tragedy,0.2581,0.0059
+tragedy,King's Men,base,The Miseries of Enforced Marriage,0.2463,-0.0059
+tragedy,King's Men,base,The Revenger's Tragedy,0.2461,-0.0061
+tragedy,King's Men,base,The Unnatural Combat,0.2554,0.0032
+tragedy,King's Men,base,Thierry and Theodoret,0.253,0.0008
+tragedy,King's Men,base,Timon of Athens,0.2512,-0.001
+tragedy,King's Men,period-matched 1603-1635,A Yorkshire Tragedy,0.1308,-0.0083
+tragedy,King's Men,period-matched 1603-1635,Antony and Cleopatra,0.1447,0.0055
+tragedy,King's Men,period-matched 1603-1635,Catiline His Conspiracy,0.1413,0.0022
+tragedy,King's Men,period-matched 1603-1635,Coriolanus,0.1356,-0.0035
+tragedy,King's Men,period-matched 1603-1635,King Lear,0.1384,-0.0007
+tragedy,King's Men,period-matched 1603-1635,Macbeth,0.1428,0.0037
+tragedy,King's Men,period-matched 1603-1635,"Othello, the Moor of Venice",0.1434,0.0043
+tragedy,King's Men,period-matched 1603-1635,Sejanus His Fall,0.139,-0.0001
+tragedy,King's Men,period-matched 1603-1635,"The Atheist's Tragedy, or The Honest Man's Revenge",0.1435,0.0044
+tragedy,King's Men,period-matched 1603-1635,"The Bloody Brother (Rollo, Duke of Normandy)",0.1419,0.0027
+tragedy,King's Men,period-matched 1603-1635,The Broken Heart,0.1504,0.0113
+tragedy,King's Men,period-matched 1603-1635,The Conspiracy (Pallantus and Eudora),0.1476,0.0085
+tragedy,King's Men,period-matched 1603-1635,The Cruel Brother,0.1424,0.0033
+tragedy,King's Men,period-matched 1603-1635,"The Devil's Charter, or Pope Alexander the Sixth",0.1413,0.0022
+tragedy,King's Men,period-matched 1603-1635,The Duchess of Malfi,0.1386,-0.0005
+tragedy,King's Men,period-matched 1603-1635,The Duke of Milan,0.1536,0.0145
+tragedy,King's Men,period-matched 1603-1635,The Fatal Dowry,0.1423,0.0032
+tragedy,King's Men,period-matched 1603-1635,The Maid's Tragedy,0.1458,0.0067
+tragedy,King's Men,period-matched 1603-1635,The Miseries of Enforced Marriage,0.1317,-0.0074
+tragedy,King's Men,period-matched 1603-1635,The Revenger's Tragedy,0.1426,0.0035
+tragedy,King's Men,period-matched 1603-1635,The Unnatural Combat,0.142,0.0029
+tragedy,King's Men,period-matched 1603-1635,Thierry and Theodoret,0.1373,-0.0018
+tragedy,King's Men,period-matched 1603-1635,Timon of Athens,0.1364,-0.0027
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",A Yorkshire Tragedy,0.2589,-0.0072
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",Catiline His Conspiracy,0.2852,0.0191
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",Sejanus His Fall,0.2799,0.0138
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)","The Atheist's Tragedy, or The Honest Man's Revenge",0.271,0.0049
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)","The Bloody Brother (Rollo, Duke of Normandy)",0.2663,0.0002
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",The Broken Heart,0.2817,0.0156
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",The Conspiracy (Pallantus and Eudora),0.2787,0.0127
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",The Cruel Brother,0.2644,-0.0017
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)","The Devil's Charter, or Pope Alexander the Sixth",0.2725,0.0065
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",The Duchess of Malfi,0.2594,-0.0067
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",The Duke of Milan,0.2717,0.0056
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",The Fatal Dowry,0.2686,0.0025
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",The Maid's Tragedy,0.2733,0.0072
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",The Miseries of Enforced Marriage,0.26,-0.0061
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",The Revenger's Tragedy,0.2573,-0.0087
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",The Unnatural Combat,0.2688,0.0027
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",Thierry and Theodoret,0.2688,0.0027
+tragedy,Admiral's (Nottingham's) Men,base,1 Tamburlaine the Great,0.2932,-0.0288
+tragedy,Admiral's (Nottingham's) Men,base,2 Tamburlaine the Great,0.3136,-0.0084
+tragedy,Admiral's (Nottingham's) Men,base,Doctor Faustus,0.3215,-0.0005
+tragedy,Admiral's (Nottingham's) Men,base,"Hoffman, or A Revenge for a Father",0.3953,0.0733
+tragedy,Admiral's (Nottingham's) Men,base,The Battle of Alcazar,0.3156,-0.0064
+tragedy,Admiral's (Nottingham's) Men,base,"The Death of Robert, Earl of Huntingdon (2 Robin Hood)",0.3285,0.0065
+tragedy,Admiral's (Nottingham's) Men,base,"The Noble Spanish Soldier (The Noble Soldier, or A Contract Broken Justly Revenged)",0.3323,0.0103
+tragedy,Admiral's (Nottingham's) Men,base,"The Wounds of Civil War, or Marius and Scilla",0.4143,0.0923
+tragedy,Admiral's (Nottingham's) Men,base,Two Lamentable Tragedies,0.3636,0.0416
+tragedy,Admiral's (Nottingham's) Men,period-matched 1587-1622,1 Tamburlaine the Great,0.2428,-0.0433
+tragedy,Admiral's (Nottingham's) Men,period-matched 1587-1622,2 Tamburlaine the Great,0.2723,-0.0137
+tragedy,Admiral's (Nottingham's) Men,period-matched 1587-1622,Doctor Faustus,0.2845,-0.0015
+tragedy,Admiral's (Nottingham's) Men,period-matched 1587-1622,"Hoffman, or A Revenge for a Father",0.3509,0.0649
+tragedy,Admiral's (Nottingham's) Men,period-matched 1587-1622,The Battle of Alcazar,0.2803,-0.0057
+tragedy,Admiral's (Nottingham's) Men,period-matched 1587-1622,"The Death of Robert, Earl of Huntingdon (2 Robin Hood)",0.2922,0.0062
+tragedy,Admiral's (Nottingham's) Men,period-matched 1587-1622,"The Noble Spanish Soldier (The Noble Soldier, or A Contract Broken Justly Revenged)",0.3027,0.0166
+tragedy,Admiral's (Nottingham's) Men,period-matched 1587-1622,"The Wounds of Civil War, or Marius and Scilla",0.4099,0.1239
+tragedy,Admiral's (Nottingham's) Men,period-matched 1587-1622,Two Lamentable Tragedies,0.328,0.042
+tragedy,Admiral's (Nottingham's) Men,"without Marlowe, Christopher (n=3 removed)","Hoffman, or A Revenge for a Father",0.3806,0.0896
+tragedy,Admiral's (Nottingham's) Men,"without Marlowe, Christopher (n=3 removed)",The Battle of Alcazar,0.3126,0.0217
+tragedy,Admiral's (Nottingham's) Men,"without Marlowe, Christopher (n=3 removed)","The Death of Robert, Earl of Huntingdon (2 Robin Hood)",0.2964,0.0054
+tragedy,Admiral's (Nottingham's) Men,"without Marlowe, Christopher (n=3 removed)","The Noble Spanish Soldier (The Noble Soldier, or A Contract Broken Justly Revenged)",0.289,-0.002
+tragedy,Admiral's (Nottingham's) Men,"without Marlowe, Christopher (n=3 removed)","The Wounds of Civil War, or Marius and Scilla",0.4117,0.1207
+tragedy,Admiral's (Nottingham's) Men,"without Marlowe, Christopher (n=3 removed)",Two Lamentable Tragedies,0.3333,0.0423
+tragedy,Children of the Queen's Revels,base,Cupid's Revenge,0.2981,0.0028
+tragedy,Children of the Queen's Revels,base,The Insatiate Countess,0.3003,0.0049
+tragedy,Children of the Queen's Revels,base,The Revenge of Bussy D'Ambois,0.3578,0.0624
+tragedy,Children of the Queen's Revels,base,The Tragedy of Charles Duke of Byron,0.3234,0.028
+tragedy,Children of the Queen's Revels,base,"The Wonder of Women, or Sophonisba",0.333,0.0376
+tragedy,Children of the Queen's Revels,period-matched 1605-1610,Cupid's Revenge,0.3512,0.0164
+tragedy,Children of the Queen's Revels,period-matched 1605-1610,The Insatiate Countess,0.3388,0.004
+tragedy,Children of the Queen's Revels,period-matched 1605-1610,The Revenge of Bussy D'Ambois,0.4113,0.0765
+tragedy,Children of the Queen's Revels,period-matched 1605-1610,The Tragedy of Charles Duke of Byron,0.3126,-0.0222
+tragedy,Children of the Queen's Revels,period-matched 1605-1610,"The Wonder of Women, or Sophonisba",0.3614,0.0266
+tragedy,Queen Henrietta Maria's Men,base,Hannibal and Scipio,0.5394,0.0859
+tragedy,Queen Henrietta Maria's Men,base,Love's Cruelty,0.4414,-0.0121
+tragedy,Queen Henrietta Maria's Men,base,Love's Sacrifice,0.434,-0.0195
+tragedy,Queen Henrietta Maria's Men,base,The Maid's Revenge,0.4858,0.0322
+tragedy,Queen Henrietta Maria's Men,base,The Traitor,0.4509,-0.0026
+tragedy,Queen Henrietta Maria's Men,period-matched 1626-1635,Hannibal and Scipio,0.5023,0.0773
+tragedy,Queen Henrietta Maria's Men,period-matched 1626-1635,Love's Cruelty,0.4111,-0.014
+tragedy,Queen Henrietta Maria's Men,period-matched 1626-1635,Love's Sacrifice,0.4024,-0.0226
+tragedy,Queen Henrietta Maria's Men,period-matched 1626-1635,The Maid's Revenge,0.4649,0.0398
+tragedy,Queen Henrietta Maria's Men,period-matched 1626-1635,The Traitor,0.4256,0.0005
+history,Lord Chamberlain's (Hunsdon's) Men,base,1 Henry the Fourth,0.2533,0.0238
+history,Lord Chamberlain's (Hunsdon's) Men,base,2 Henry the Fourth,0.2779,0.0484
+history,Lord Chamberlain's (Hunsdon's) Men,base,"A Larum for London, or The Siege of Antwerp",0.2143,-0.0152
+history,Lord Chamberlain's (Hunsdon's) Men,base,Henry the Fifth,0.2256,-0.004
+history,Lord Chamberlain's (Hunsdon's) Men,base,King John,0.2954,0.0659
+history,Lord Chamberlain's (Hunsdon's) Men,base,Richard the Second,0.2718,0.0423
+history,Lord Chamberlain's (Hunsdon's) Men,base,Thomas Lord Cromwell,0.21,-0.0195
+history,Queen Elizabeth's Men,base,1 The Troublesome Reign of King John,0.4274,0.0532
+history,Queen Elizabeth's Men,base,2 The Troublesome Reign of King John,0.4128,0.0387
+history,Queen Elizabeth's Men,base,Edward the First,0.3922,0.018
+history,Queen Elizabeth's Men,base,The Love of King David and Fair Bathsheba,0.2941,-0.0801
+history,Queen Elizabeth's Men,base,The True Chronicle of King Leir (King Lear and his Three Daughters),0.3735,-0.0007
+history,Queen Elizabeth's Men,base,The True Tragedy of Richard the Third,0.4208,0.0466
+history,Derby's (Strange's) Men,base,1 Edward the Fourth,0.3871,0.1013
+history,Derby's (Strange's) Men,base,1 Henry the Sixth,0.2817,-0.004
+history,Derby's (Strange's) Men,base,2 Edward the Fourth,0.2988,0.0131
+history,Derby's (Strange's) Men,base,Richard the Third,0.3343,0.0485
+history,Derby's (Strange's) Men,base,The Reign of King Edward the Third,0.2461,-0.0396
+history,Queen Elizabeth's Men (core: McMillin & MacLean),base,1 The Troublesome Reign of King John,0.2833,-0.0016
+history,Queen Elizabeth's Men (core: McMillin & MacLean),base,2 The Troublesome Reign of King John,0.301,0.0162
+history,Queen Elizabeth's Men (core: McMillin & MacLean),base,The True Chronicle of King Leir (King Lear and his Three Daughters),0.2834,-0.0014
+history,Queen Elizabeth's Men (core: McMillin & MacLean),base,The True Tragedy of Richard the Third,0.3932,0.1084

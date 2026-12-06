@@ -1,0 +1,13 @@
+genre,comparison,n_X,n_Y,jsd,range_2_5_97_5,percentile,position
+comedy,Shakespeare vs other Chamberlain/King works,9,16,0.466,0.170–0.364,100.0,above range
+comedy,Shakespeare vs works of other named companies,9,102,0.265,0.138–0.327,85.0,within range
+comedy,other Chamberlain/King works vs works of other named companies,16,102,0.209,0.095–0.219,95.3,within range
+comedy,Shakespeare vs genre without any Chamberlain/King work,9,126,0.258,0.144–0.335,72.6,within range
+comedy,other Chamberlain/King works vs genre without any Chamberlain/King work,16,126,0.211,0.097–0.225,94.7,within range
+comedy,Shakespeare vs all other works of the genre (cf. Section 3.2),9,142,0.267,0.141–0.339,80.3,within range
+tragedy,Shakespeare vs other Chamberlain/King works,10,17,0.361,0.168–0.458,86.4,within range
+tragedy,Shakespeare vs works of other named companies,10,39,0.351,0.153–0.387,92.0,within range
+tragedy,other Chamberlain/King works vs works of other named companies,17,39,0.181,0.094–0.269,65.5,within range
+tragedy,Shakespeare vs genre without any Chamberlain/King work,10,84,0.339,0.171–0.391,86.1,within range
+tragedy,other Chamberlain/King works vs genre without any Chamberlain/King work,17,84,0.267,0.110–0.283,95.5,within range
+tragedy,Shakespeare vs all other works of the genre (cf. Section 3.2),10,101,0.321,0.159–0.383,85.1,within range

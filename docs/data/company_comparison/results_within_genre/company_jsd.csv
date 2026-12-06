@@ -1,0 +1,36 @@
+genre,company,variant,note,n_A,n_B,n_A_uncertain_attribution,years_A,mean_included_share_A,mean_included_share_B,jsd_cond_bits,jsd_rest_bits,random_median,random_p2_5,random_p97_5,observed_percentile,position,loo_most_influential,loo_delta,top_author,top_author_n,jsd_delta_vs_base
+comedy,Queen Henrietta Maria's Men,base,,20,131,1,1626-1638,0.446,0.327,0.2162,0.0939,0.13,0.0858,0.1958,99.3,above range,A New Trick to Cheat the Devil,0.0279,"Shirley, James",11,
+comedy,Queen Henrietta Maria's Men,period-matched 1626-1638,,20,19,1,1626-1638,0.446,0.374,0.2183,0.0934,0.1809,0.1258,0.2927,82.7,inside range,The Hollander (Love's Trial),0.0321,"Shirley, James",11,0.0021
+comedy,Queen Henrietta Maria's Men,"without Shirley, James (n=11 removed)",,9,131,1,1626-1638,0.453,0.327,0.2668,0.116,0.2254,0.1475,0.3358,77.1,inside range,The Hollander (Love's Trial),0.0556,"Shirley, James",11,0.0506
+comedy,Children of the Queen's Revels,base,,15,136,1,1604-1610,0.298,0.348,0.1364,0.0454,0.1568,0.0996,0.2296,27.4,inside range,The Dutch Courtesan (Cockle de Moye),0.029,"Chapman, George",4,
+comedy,Children of the Queen's Revels,period-matched 1604-1610,,15,19,1,1604-1610,0.298,0.379,0.1535,0.0566,0.1452,0.0906,0.2199,59.2,inside range,Your Five Gallants (The Five Witty Gallants),0.0343,"Chapman, George",4,0.0171
+comedy,Children of the Queen's Revels,"without Chapman, George (n=4 removed)",,11,136,1,1604-1610,0.297,0.348,0.1186,0.0396,0.1971,0.1293,0.2948,0.6,below range,The Dutch Courtesan (Cockle de Moye),0.0371,"Chapman, George",4,-0.0178
+comedy,King's Men,base,,14,137,0,1604-1636,0.316,0.345,0.1984,0.0659,0.1653,0.1082,0.2486,80.3,inside range,The Tempest,0.0259,"Jonson, Ben",6,
+comedy,King's Men,period-matched 1604-1636,,14,79,0,1604-1636,0.316,0.371,0.1844,0.065,0.1476,0.0943,0.2346,78.4,inside range,Rule a Wife and Have a Wife,0.022,"Jonson, Ben",6,-0.014
+comedy,King's Men,"without Jonson, Ben (n=6 removed)",,8,137,0,1604-1636,0.283,0.345,0.3076,0.0978,0.2438,0.159,0.3597,87.9,inside range,The Northern Lass,0.0508,"Jonson, Ben",6,0.1092
+comedy,Children of Paul's (second),base,,13,138,2,1599-1606,0.381,0.339,0.168,0.0623,0.174,0.1156,0.2638,43.1,inside range,"A Mad World, My Masters",0.0496,"Middleton, Thomas",5,
+comedy,Children of Paul's (second),period-matched 1599-1606,,13,27,2,1599-1606,0.381,0.3,0.1872,0.0681,0.2,0.1386,0.2852,34.7,inside range,"A Mad World, My Masters",0.0427,"Middleton, Thomas",5,0.0192
+comedy,Children of Paul's (second),"without Middleton, Thomas (n=5 removed)",,8,138,2,1599-1606,0.343,0.339,0.2581,0.0882,0.2427,0.1576,0.359,61.7,inside range,Northward Ho,0.0452,"Middleton, Thomas",5,0.0901
+comedy,Lord Chamberlain's (Hunsdon's) Men,base,,11,140,1,1594-1603,0.303,0.346,0.2092,0.0687,0.1915,0.1245,0.2951,66.0,inside range,Every Man in His Humor,0.0357,"Shakespeare, William",8,
+comedy,Lord Chamberlain's (Hunsdon's) Men,period-matched 1594-1603,,11,20,1,1594-1603,0.303,0.289,0.2852,0.0845,0.2514,0.181,0.3453,80.8,inside range,As You Like It,0.0213,"Shakespeare, William",8,0.076
+comedy,Lord Chamberlain's (Hunsdon's) Men,"without Shakespeare, William (n=8 removed)",descriptive only: n_A < 5,3,140,0,1594-1603,0.266,0.346,0.4329,0.1327,0.4191,0.2922,0.6223,55.7,inside range,Every Man Out of His Humor,0.1396,"Shakespeare, William",8,0.2237
+comedy,Admiral's (Nottingham's) Men,base,,6,145,0,1596-1600,0.131,0.351,0.4166,0.1247,0.2829,0.1882,0.4317,95.8,inside range,The Blind Beggar of Alexandria (Irus),0.1071,"Haughton, William",2,
+comedy,Admiral's (Nottingham's) Men,period-matched 1596-1600,,6,12,0,1596-1600,0.131,0.377,0.4628,0.1499,0.3496,0.2588,0.4736,96.4,inside range,The Blind Beggar of Alexandria (Irus),0.1068,"Haughton, William",2,0.0462
+comedy,Children of the King's Revels,base,,6,145,0,1607-1608,0.405,0.34,0.2031,0.0795,0.2885,0.1947,0.4136,4.1,inside range,Humor Out of Breath,0.0776,"Barry, Lording",2,
+comedy,Lady Elizabeth's Men,base,,5,146,1,1613-1625,0.278,0.345,0.3399,0.1062,0.3186,0.2127,0.4712,63.6,inside range,Monsieur Thomas (Father's Own Son),0.0875,"Fletcher, John",2,
+comedy,Lady Elizabeth's Men,period-matched 1613-1625,,5,16,1,1613-1625,0.278,0.333,0.3613,0.111,0.3675,0.2565,0.4826,44.7,inside range,Monsieur Thomas (Father's Own Son),0.1054,"Fletcher, John",2,0.0214
+comedy,Children of Paul's (first),base,,5,146,1,1584-1589,0.363,0.342,0.5391,0.1907,0.3187,0.2105,0.4852,99.6,above range,Mother Bombie,0.1297,"Lyly, John",5,
+tragedy,King's Men,base,,23,88,1,1603-1635,0.42,0.418,0.2522,0.1057,0.1487,0.0896,0.2351,99.2,above range,The Broken Heart,0.0109,"Shakespeare, William",6,
+tragedy,King's Men,period-matched 1603-1635,,23,40,1,1603-1635,0.42,0.393,0.1391,0.0572,0.1184,0.0777,0.1935,75.8,inside range,The Duke of Milan,0.0145,"Shakespeare, William",6,-0.1131
+tragedy,King's Men,"without Shakespeare, William (n=6 removed)",,17,88,1,1603-1635,0.462,0.418,0.2661,0.1193,0.1815,0.1114,0.2789,95.6,inside range,Catiline His Conspiracy,0.0191,"Shakespeare, William",6,0.0139
+tragedy,Admiral's (Nottingham's) Men,base,,9,102,2,1587-1622,0.448,0.416,0.322,0.1404,0.2752,0.1675,0.4029,77.9,inside range,"The Wounds of Civil War, or Marius and Scilla",0.0923,"Marlowe, Christopher",3,
+tragedy,Admiral's (Nottingham's) Men,period-matched 1587-1622,,9,66,2,1587-1622,0.448,0.413,0.286,0.1246,0.2454,0.1511,0.3895,73.0,inside range,"The Wounds of Civil War, or Marius and Scilla",0.1239,"Marlowe, Christopher",3,-0.036
+tragedy,Admiral's (Nottingham's) Men,"without Marlowe, Christopher (n=3 removed)",,6,102,2,1587-1622,0.395,0.416,0.291,0.1174,0.3297,0.2119,0.4965,30.4,inside range,"The Wounds of Civil War, or Marius and Scilla",0.1207,"Marlowe, Christopher",3,-0.031
+tragedy,Children of the Queen's Revels,base,,5,106,0,1605-1610,0.339,0.422,0.2954,0.114,0.3712,0.2501,0.541,14.8,inside range,The Revenge of Bussy D'Ambois,0.0624,"Marston, John",2,
+tragedy,Children of the Queen's Revels,period-matched 1605-1610,,5,16,0,1605-1610,0.339,0.391,0.3348,0.1229,0.3222,0.2002,0.5287,56.0,inside range,The Revenge of Bussy D'Ambois,0.0765,"Marston, John",2,0.0394
+tragedy,Queen Henrietta Maria's Men,base,,5,106,0,1626-1635,0.55,0.412,0.4535,0.2329,0.3712,0.2469,0.5453,84.2,inside range,Hannibal and Scipio,0.0859,"Shirley, James",3,
+tragedy,Queen Henrietta Maria's Men,period-matched 1626-1635,,5,11,0,1626-1635,0.55,0.375,0.425,0.2189,0.3229,0.2212,0.5604,81.1,inside range,Hannibal and Scipio,0.0773,"Shirley, James",3,-0.0285
+history,Lord Chamberlain's (Hunsdon's) Men,base,,7,27,0,1595-1601,0.283,0.399,0.2295,0.0862,0.2807,0.1727,0.4761,24.8,inside range,King John,0.0659,"Shakespeare, William",5,
+history,Queen Elizabeth's Men,base,,6,28,3,1589-1591,0.483,0.352,0.3742,0.1652,0.2975,0.1809,0.4883,81.9,inside range,The Love of King David and Fair Bathsheba,-0.0801,"Peele, George",2,
+history,Derby's (Strange's) Men,base,,5,29,2,1592-1599,0.438,0.364,0.2857,0.1198,0.3138,0.1841,0.5339,37.0,inside range,1 Edward the Fourth,0.1013,"Shakespeare, William",3,
+history,Queen Elizabeth's Men (core: McMillin & MacLean),base,descriptive only: n_A < 5,4,30,1,1589-1589,0.419,0.369,0.2848,0.1152,0.3577,0.1994,0.6064,24.2,inside range,The True Tragedy of Richard the Third,0.1084,,0,

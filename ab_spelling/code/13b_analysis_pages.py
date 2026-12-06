@@ -8,7 +8,8 @@ the topic labels and the work → representative-edition map, reads
     <aggregate>/shakespeare/       18_shakespeare.py   (Shakespeare vs the rest of the genre; 19 play distances, download only)
     <aggregate>/author_by_genre/   22_author_by_genre.py (author groups vs the rest of the genre, random reference, contributions)
     <aggregate>/chronology/        23_chronology.py    (topics by estimated first-performance / composition decade)
-    <aggregate>/company/           20/21               (company metadata coverage; candidate pair list — no company comparison yet)
+    <aggregate>/company/           20/21               (company metadata coverage; candidate pair list)
+    <aggregate>/company_comparison/ 26/27            (company groups within genre and whole repertories; the page itself, companies.html, is written by 28_company_page.py after 13_site.py — this module only adds its link and landing card)
 
 and writes  shakespeare.html, chronology.html  and the copies of the result files under  <out>/data/<folder>/ .
 It also hands 13_site.py the two landing cards, the links on the Genre and topic pages and the Methods sections.
@@ -89,9 +90,11 @@ class Analysis:
     def __init__(self, ctx):
         self.c = ctx; agg = ctx['agg']; self.agg = agg; self.out = ctx['out']; self.E = ctx['E']
         self.sh = agg / 'shakespeare'; self.ab = agg / 'author_by_genre'; self.ch = agg / 'chronology'; self.co = agg / 'company'; self.wc = agg / 'window_check'
+        self.cc = agg / 'company_comparison'   # 26/27: the company comparison; its page is written by 28_company_page.py
         self.have = {'shakespeare': (self.sh / 'jsd.csv').exists(), 'author_by_genre': (self.ab / 'author_jsd.csv').exists(),
                      'chronology': (self.ch / 'coverage.csv').exists(), 'company': (self.co / 'company_coverage.csv').exists(),
-                     'window_check': (self.wc / 'window_topic_means.csv').exists() and (self.wc / 'window_works.csv').exists() and (self.wc / 'window_counts.csv').exists()}
+                     'window_check': (self.wc / 'window_topic_means.csv').exists() and (self.wc / 'window_works.csv').exists() and (self.wc / 'window_counts.csv').exists(),
+                     'company_comparison': (self.cc / 'results_within_genre' / 'company_jsd.csv').exists()}
         self.today = datetime.date.today().isoformat()
         # work → representative edition page, and titles/authors as the site shows them
         self.rep = ctx['rep_edition']; self.work_title = ctx['work_title']; self.work_author = ctx['work_author']
@@ -141,6 +144,7 @@ class Analysis:
         items = [('genre.html', 'Genre')]
         if self.have['shakespeare'] or self.have['author_by_genre']: items.append(('shakespeare.html', 'Authors'))
         if self.have['chronology']: items.append(('chronology.html', 'Chronology'))
+        if self.have['company_comparison']: items.append(('companies.html', 'Companies'))
         return items
 
     def index_cards(self):
@@ -149,12 +153,15 @@ class Analysis:
             cards += ('<div class="card"><h3><a href="shakespeare.html">Shakespeare and his contemporaries</a></h3><div class="whence">Within comedy, tragedy and history: how the topic shares of Shakespeare\'s works, and of every author with five or more works, compare with the rest of the genre — with a random same-size reference, and the works behind each difference.</div></div>')
         if self.have['chronology']:
             cards += ('<div class="card"><h3><a href="chronology.html">Chronology</a></h3><div class="whence">The corpus by estimated first-performance / composition decade: sample size per decade, mean topic shares within comedy, tragedy and history, and a way to trace any cell back to its works.</div></div>')
+        if self.have['company_comparison']:
+            cards += ('<div class="card"><h3><a href="companies.html">Acting companies</a></h3><div class="whence">Within comedy, tragedy and history: how the topic shares of the plays first performed by a company compare with the rest of the genre, with a random same-size reference and a date-restricted check; whole repertories with plain and genre-matched references; and the plays behind two concentrations of subject matter.</div></div>')
         return cards
 
     def genre_links(self):
         parts = []
         if self.have['shakespeare'] or self.have['author_by_genre']: parts.append('<a href="shakespeare.html">Shakespeare and his contemporaries</a> (author groups against the rest of the same genre)')
         if self.have['chronology']: parts.append('<a href="chronology.html">Chronology</a> (the same measure by estimated first-performance / composition decade)')
+        if self.have['company_comparison']: parts.append('<a href="companies.html">Acting companies</a> (company groups against the rest of the same genre)')
         return f'<p class="note">Related analyses: {" · ".join(parts)}.</p>' if parts else ''
 
     def topic_links(self, t):
@@ -649,6 +656,7 @@ document.querySelectorAll('.tabs').forEach(tb=>tb.querySelectorAll('button').for
             self.build_shakespeare(); made.append('shakespeare.html')
         if self.have['chronology']:
             self.build_chronology(); made.append('chronology.html')
+        if self.have['company_comparison']: print('company comparison found: run 28_company_page.py after this build to write companies.html (the link and landing card are already in place)')
         for w in self.warnings: print('WARNING (13b):', w)
         print(f'analysis pages: {", ".join(made) or "none"}; {n} result files copied to data/')
         return made

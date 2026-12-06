@@ -176,6 +176,16 @@ if [ "$MODE" = "site" ]; then
   python "$CODE/13_site.py" --chunks "$CH" --runs "$RUNS" --seed "$SEED" --manifest "$MANIFEST" --out "${B_SITE_OUT:-$REPO/docs}" \
       --repo-url "${B_REPO_URL:-https://github.com/a21694114-art/renaissance-drama-corpus-v3}" --credit "${B_CREDIT:-Grace}" ${DEEPARGS[@]+"${DEEPARGS[@]}"} ${B_USE:+--use "$B_USE"}; exit 0
 fi
+if [ "$MODE" = "companies" ]; then   # the company comparison (26, 27) and its page (28); run after "site"
+  CH="$OUT_ROOT/chunks_w500"; RUNS="$OUT_ROOT/runs_$SLUG$RUNS_SUFFIX"; AGG="$RUNS/topics_B_s$SEED/aggregate"; CC="$AGG/company_comparison"
+  mkdir -p "$CC/inputs" "$CC/results_within_genre" "$CC/results_overall_pool_companies"
+  [ -f "$CC/inputs/work_topic_share.csv" ] || cp "$AGG/work_topic_share.csv" "$CC/inputs/"
+  [ -f "$CC/inputs/topic_sheet.csv" ] || cp "$RUNS/topics_B_s$SEED/topic_sheet.csv" "$CC/inputs/"
+  [ -f "$CC/inputs/company_fields_by_work.csv" ] || cp "$AGG/company/company_fields_by_work.csv" "$CC/inputs/"
+  python "$CODE/26_company_by_genre.py" --wts "$CC/inputs/work_topic_share.csv" --sheet "$CC/inputs/topic_sheet.csv" --company "$CC/inputs/company_fields_by_work.csv" --seed "$SEED" --out "$CC/results_within_genre"
+  python "$CODE/27_company_overall.py" --wts "$CC/inputs/work_topic_share.csv" --sheet "$CC/inputs/topic_sheet.csv" --company "$CC/inputs/company_fields_by_work.csv" --seed "$SEED" --pool company --out "$CC/results_overall_pool_companies"
+  python "$CODE/28_company_page.py" --runs "$RUNS" --seed "$SEED" --docs "${B_SITE_OUT:-$REPO/docs}" --patch-nav; exit 0
+fi
 if [ "$MODE" = "map" ]; then
   CH="$OUT_ROOT/chunks_w500"; RUNS="$OUT_ROOT/runs_$SLUG$RUNS_SUFFIX"
   DEEP="${B_DEEP:-$HOME/Library/CloudStorage/Dropbox/Clustering Character Archetypes/early-modern-drama-character-clustering/data/DEEP_data.csv}"

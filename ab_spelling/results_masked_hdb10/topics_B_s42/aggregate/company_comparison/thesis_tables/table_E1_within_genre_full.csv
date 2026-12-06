@@ -1,0 +1,36 @@
+genre,company,variant,n,n_queried,comparison_plays,dates,jsd,random_median,range_2_5_97_5,percentile,position,delta_vs_full,most_influential_play,loo_delta
+comedy,Queen Henrietta Maria's Men,full period,20,1,131,1626–1638,0.216,0.130,0.086–0.196,99.3,above range,,A New Trick to Cheat the Devil,0.0279
+comedy,Queen Henrietta Maria's Men,date-restricted 1626–1638,20,1,19,1626–1638,0.218,0.181,0.126–0.293,82.7,within range,+0.002,The Hollander (Love's Trial),0.0321
+comedy,Queen Henrietta Maria's Men,without Shirley (11 removed),9,1,131,1626–1638,0.267,0.225,0.147–0.336,77.1,within range,+0.051,The Hollander (Love's Trial),0.0556
+comedy,Children of the Queen's Revels,full period,15,1,136,1604–1610,0.136,0.157,0.100–0.230,27.4,within range,,The Dutch Courtesan (Cockle de Moye),0.029
+comedy,Children of the Queen's Revels,date-restricted 1604–1610,15,1,19,1604–1610,0.153,0.145,0.091–0.220,59.2,within range,+0.017,Your Five Gallants (The Five Witty Gallants),0.0343
+comedy,Children of the Queen's Revels,without Chapman (4 removed),11,1,136,1604–1610,0.119,0.197,0.129–0.295,0.6,below range,−0.018,The Dutch Courtesan (Cockle de Moye),0.0371
+comedy,King's Men,full period,14,0,137,1604–1636,0.198,0.165,0.108–0.249,80.3,within range,,The Tempest,0.0259
+comedy,King's Men,date-restricted 1604–1636,14,0,79,1604–1636,0.184,0.148,0.094–0.235,78.4,within range,−0.014,Rule a Wife and Have a Wife,0.022
+comedy,King's Men,without Jonson (6 removed),8,0,137,1604–1636,0.308,0.244,0.159–0.360,87.9,within range,+0.109,The Northern Lass,0.0508
+comedy,Children of Paul's (second),full period,13,2,138,1599–1606,0.168,0.174,0.116–0.264,43.1,within range,,"A Mad World, My Masters",0.0496
+comedy,Children of Paul's (second),date-restricted 1599–1606,13,2,27,1599–1606,0.187,0.200,0.139–0.285,34.7,within range,+0.019,"A Mad World, My Masters",0.0427
+comedy,Children of Paul's (second),without Middleton (5 removed),8,2,138,1599–1606,0.258,0.243,0.158–0.359,61.7,within range,+0.090,Northward Ho,0.0452
+comedy,Lord Chamberlain's (Hunsdon's) Men,full period,11,1,140,1594–1603,0.209,0.192,0.124–0.295,66.0,within range,,Every Man in His Humor,0.0357
+comedy,Lord Chamberlain's (Hunsdon's) Men,date-restricted 1594–1603,11,1,20,1594–1603,0.285,0.251,0.181–0.345,80.8,within range,+0.076,As You Like It,0.0213
+comedy,Lord Chamberlain's (Hunsdon's) Men,without Shakespeare (8 removed),3,0,140,1594–1603,0.433,0.419,0.292–0.622,55.7,within range,+0.224,Every Man Out of His Humor,0.1396
+comedy,Admiral's (Nottingham's) Men,full period,6,0,145,1596–1600,0.417,0.283,0.188–0.432,95.8,within range,,The Blind Beggar of Alexandria (Irus),0.1071
+comedy,Admiral's (Nottingham's) Men,date-restricted 1596–1600,6,0,12,1596–1600,0.463,0.350,0.259–0.474,96.4,within range,+0.046,The Blind Beggar of Alexandria (Irus),0.1068
+comedy,Children of the King's Revels,full period,6,0,145,1607–1608,0.203,0.288,0.195–0.414,4.1,within range,,Humor Out of Breath,0.0776
+comedy,Lady Elizabeth's Men,full period,5,1,146,1613–1625,0.340,0.319,0.213–0.471,63.6,within range,,Monsieur Thomas (Father's Own Son),0.0875
+comedy,Lady Elizabeth's Men,date-restricted 1613–1625,5,1,16,1613–1625,0.361,0.367,0.257–0.483,44.7,within range,+0.021,Monsieur Thomas (Father's Own Son),0.1054
+comedy,Children of Paul's (first),full period,5,1,146,1584–1589,0.539,0.319,0.210–0.485,99.6,above range,,Mother Bombie,0.1297
+tragedy,King's Men,full period,23,1,88,1603–1635,0.252,0.149,0.090–0.235,99.2,above range,,The Broken Heart,0.0109
+tragedy,King's Men,date-restricted 1603–1635,23,1,40,1603–1635,0.139,0.118,0.078–0.194,75.8,within range,−0.113,The Duke of Milan,0.0145
+tragedy,King's Men,without Shakespeare (6 removed),17,1,88,1603–1635,0.266,0.181,0.111–0.279,95.6,within range,+0.014,Catiline His Conspiracy,0.0191
+tragedy,Admiral's (Nottingham's) Men,full period,9,2,102,1587–1622,0.322,0.275,0.168–0.403,77.9,within range,,"The Wounds of Civil War, or Marius and Scilla",0.0923
+tragedy,Admiral's (Nottingham's) Men,date-restricted 1587–1622,9,2,66,1587–1622,0.286,0.245,0.151–0.390,73.0,within range,−0.036,"The Wounds of Civil War, or Marius and Scilla",0.1239
+tragedy,Admiral's (Nottingham's) Men,without Marlowe (3 removed),6,2,102,1587–1622,0.291,0.330,0.212–0.496,30.4,within range,−0.031,"The Wounds of Civil War, or Marius and Scilla",0.1207
+tragedy,Children of the Queen's Revels,full period,5,0,106,1605–1610,0.295,0.371,0.250–0.541,14.8,within range,,The Revenge of Bussy D'Ambois,0.0624
+tragedy,Children of the Queen's Revels,date-restricted 1605–1610,5,0,16,1605–1610,0.335,0.322,0.200–0.529,56.0,within range,+0.039,The Revenge of Bussy D'Ambois,0.0765
+tragedy,Queen Henrietta Maria's Men,full period,5,0,106,1626–1635,0.454,0.371,0.247–0.545,84.2,within range,,Hannibal and Scipio,0.0859
+tragedy,Queen Henrietta Maria's Men,date-restricted 1626–1635,5,0,11,1626–1635,0.425,0.323,0.221–0.560,81.1,within range,−0.029,Hannibal and Scipio,0.0773
+history,Lord Chamberlain's (Hunsdon's) Men,full period,7,0,27,1595–1601,0.230,0.281,0.173–0.476,24.8,within range,,King John,0.0659
+history,Queen Elizabeth's Men,full period,6,3,28,1589–1591,0.374,0.297,0.181–0.488,81.9,within range,,The Love of King David and Fair Bathsheba,-0.0801
+history,Derby's (Strange's) Men,full period,5,2,29,1592–1599,0.286,0.314,0.184–0.534,37.0,within range,,1 Edward the Fourth,0.1013
+history,Queen Elizabeth's Men (core: McMillin & MacLean) — descriptive only (n < 5),full period,4,1,30,1589–1589,0.285,0.358,0.199–0.606,24.2,within range,,The True Tragedy of Richard the Third,0.1084
